@@ -1,6 +1,4 @@
-Welcome to the selenium-pom-example wiki!
+Welcome to the selenium-pom-framework documentation.
 
-There are two sections here:
+## Getting started
 
-* Getting started as a committer
-* Using the framework in your own tests
