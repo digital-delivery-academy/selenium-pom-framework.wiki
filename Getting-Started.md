@@ -29,7 +29,9 @@ We're going to use OpenJDK, and we're going to get version 12 as that's the vers
 Open a Terminal window and enter the following commands.
 
 `brew tap AdoptOpenJDK/openjdk`
+
 `brew cask install adoptopenjdk12`
+
 `brew cask install adoptopenjdk12-jre`
 
 ### Installing Maven
@@ -51,8 +53,11 @@ Right now, the framework comes from GitHub packages which requires some addition
 Open a Terminal window and enter the following commands.
 
 `cd ~/.m2`
+
 `mv settings.xml bkup-settings.xml`
+
 `touch settings.xml`
+
 `vi settings.xml`
 
 Now, press `i` and paste the following (replacing GITHUB_USERNAME and GITHUB_PERSONAL_ACCESS_TOKEN_FOR_PACKAGES with the credentials we created in the step before): 
