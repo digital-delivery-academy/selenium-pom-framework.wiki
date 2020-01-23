@@ -4,7 +4,7 @@ We're going to assume for this guide that you're sat on you laptop with a comple
 
 Initially this guide is going to be written using Mac, as that's where I am right now.  Once I've written the guide, I'll boot into Windows and add the steps you'd take for setting up your environment on Windows as well.
 
-If you get stuck getting started with this, email you're issues over to "steve.walton@evoco.co.uk" or raise an issue here (https://github.com/digital-delivery-academy/selenium-pom-framework/issues) and tag it with "help needed) and I'll pick it up.
+If you get stuck getting started with this, email you're issues over to "steve.walton@evoco.co.uk" or raise an issue here (https://github.com/digital-delivery-academy/selenium-pom-framework/issues) and tag it with "help needed") and I'll pick it up.
 
 ## Getting started
 
